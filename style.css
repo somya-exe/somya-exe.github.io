@@ -1,0 +1,128 @@
+:root {
+  --bg: #f6f4f0;
+  --card: #ffffff;
+  --text: #22201e;
+  --muted: #78736d;
+  --border: #e6e2da;
+  --pill: #f1eee8;
+  --note-bg: #fdf8d8;
+}
+
+body.dark {
+  --bg: #141413;
+  --card: #1e1e1c;
+  --text: #f3f1ed;
+  --muted: #9c978f;
+  --border: #2e2d2a;
+  --pill: #282724;
+  --note-bg: #2a2718;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+  transition: background 0.3s, color 0.3s;
+}
+
+.bento {
+  width: 100%;
+  max-width: 820px;
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 16px;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 24px;
+}
+
+.top-bar, .footer-card {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 24px;
+}
+
+.handle { font-weight: 600; font-size: 0.95rem; }
+.top-right { display: flex; gap: 12px; align-items: center; font-size: 0.85rem; color: var(--muted); }
+
+button, .pill {
+  background: var(--pill);
+  border: 1px solid var(--border);
+  color: var(--text);
+  padding: 6px 14px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.small-label { font-size: 0.8rem; color: var(--muted); display: flex; align-items: center; gap: 6px; }
+h1 { font-family: 'Instrument Serif', serif; font-size: 3.2rem; font-weight: 400; margin: 10px 0; }
+.bio { color: var(--muted); line-height: 1.6; font-size: 0.95rem; margin-bottom: 18px; }
+
+.tags { display: flex; flex-wrap: wrap; gap: 8px; }
+.tags span { background: var(--pill); padding: 5px 12px; border-radius: 999px; font-size: 0.78rem; color: var(--muted); }
+
+.polaroid-card { display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+.polaroid-frame { background: #fff; padding: 10px 10px 24px; border: 1px solid var(--border); border-radius: 12px; box-shadow: 0 6px 18px rgba(0,0,0,0.05); }
+.polaroid-frame img { width: 100%; max-width: 190px; border-radius: 8px; display: block; }
+.caption { font-family: 'Instrument Serif', serif; font-size: 1.25rem; margin-top: 12px; color: var(--muted); }
+
+.pulse-dot { width: 8px; height: 8px; background: #1db954; border-radius: 50%; display: inline-block; }
+
+.note-card { background: var(--note-bg); }
+.note-header { display: flex; justify-content: space-between; margin-bottom: 12px; }
+.note-body { font-size: 0.9rem; line-height: 1.7; outline: none; min-height: 120px; }
+
+.social-links { display: flex; gap: 10px; }
+
+@media (max-width: 680px) {
+  .bento { grid-template-columns: 1fr; }
+}
+h1 em {
+  color: #d97b93;
+  font-style: italic;
+}
+
+.caption {
+  color: #d97b93;
+}
+
+
+.polaroid-frame {
+  background: #f5efe6;
+  border: 1px solid #e2d8c8;
+  box-shadow: 0 6px 16px rgba(130, 110, 85, 0.08);
+  will-change: transform;
+}
+
+body.dark .polaroid-frame {
+  background: #272420;
+  border-color: #3a352e;
+}
+
+.music-card .small-label {
+  margin-bottom: 10px;
+}
+
+.note-body {
+  min-height: 85px;
+  font-size: 0.86rem;
+  line-height: 1.55;
+}

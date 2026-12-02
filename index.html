@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>somya's space</title>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="bento">
+    <header class="card top-bar">
+      <span class="handle">@somya-exe</span>
+      <div class="top-right">
+        <span id="clock">00:00</span>
+        <button id="theme-toggle">night mode</button>
+      </div>
+    </header>
+
+    <section class="card intro-card">
+      <p class="small-label">welcome to my desk</p>
+      <h1>Hi, I’m <em>Somya.</em></h1>
+      <p class="bio">
+       Just a girl who loves to code and listen to music. This is my little corner of the internet where I share my projects, thoughts, and some random stuff I find interesting.
+      </p>
+      <div class="tags">
+        <span>html / css / javascript</span>
+        <span>late night coding</span>
+        <span>music</span>
+      </div>
+    </section>
+
+    <aside class="card polaroid-card">
+      <div class="polaroid-frame">
+        <img src="jal.png" alt="Jal lijiye" />
+      </div>
+      <p class="caption">Stay hydrated besties</p>
+    </aside>
+
+    <section class="card music-card">
+      <p class="small-label"><span class="pulse-dot"></span> my go-to track</p>
+
+      <iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/0fCQRUbk8LIQTdQYGNtGyv?utm_source=generator&si=5f44ffcd1f874179" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    </section>
+
+    <section class="card note-card">
+      <div class="note-header">
+        <span class="small-label">scrapbook note</span>
+        <span class="small-label">click to edit</span>
+      </div>
+      <div class="note-body" contenteditable="true">
+        things to remember:<br>
+        - drink water to avoid acne<br>
+        - push code to github<br>
+        - take a break when stuck<br>
+        - meditate
+      </div>
+    </section>
+    
+    <footer class="card footer-card">
+      <span class="small-label">find me around</span>
+      <div class="social-links">
+        <a href="https://github.com/somya-exe" target="_blank" class="pill">github ↗</a>
+        <a href="https://instagram.com" target="_blank" class="pill">instagram ↗</a>
+        <a href="https://discord.gg/Dzt6kz7Q" target="_blank" class="pill">discord ↗</a>
+      </div>
+    </footer>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
